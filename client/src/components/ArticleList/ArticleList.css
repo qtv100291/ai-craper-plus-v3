@@ -1,0 +1,26 @@
+.article-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+  gap: 1.25rem;
+  padding: 0 1rem;
+}
+
+.article-list-empty {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: #888;
+  font-size: 1.1rem;
+}
+
+.article-list-empty-hint {
+  font-size: 0.9rem;
+  color: #aaa;
+  margin-top: 0.5rem;
+}
+
+@media (max-width: 480px) {
+  .article-list {
+    grid-template-columns: 1fr;
+    padding: 0 0.5rem;
+  }
+}
