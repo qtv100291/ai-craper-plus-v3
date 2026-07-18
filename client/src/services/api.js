@@ -1,4 +1,6 @@
-const API_BASE = '/api/articles';
+// In dev: uses Vite proxy; in prod: full Render URL from env var
+const API_BASE_URL = import.meta.env.VITE_API_URL || '';
+const API_BASE = `${API_BASE_URL}/api/articles`;
 
 async function getJSON(url) {
   const response = await fetch(url);
